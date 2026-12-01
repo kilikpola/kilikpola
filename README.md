@@ -1,109 +1,174 @@
-<!-- Profile README: place this file in a public repository named exactly like your GitHub username. -->
-<!-- Profile cards by GitSkins (https://www.gitskins.com) — change `theme=` on any card to restyle it. -->
+<div align="center">
+
+<img src="https://www.gitskins.com/api/readme-reference/hero?username=kilikpola&theme=neon&role=Aspiring%20Data%20Scientist&location=Orbiting%20AI%20%C2%B7%20Linux%20%C2%B7%20Python&v=readme-reference-2" width="100%" alt="Shadow Dancer profile banner" />
+
+<br/>
+
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Aspiring+Data+Scientist+%F0%9F%9B%B0%EF%B8%8F;%24+whoami+%E2%86%92+aspiring_data_scientist;%24+cat+interests+%E2%86%92+AI+%E2%80%A2+Linux+%E2%80%A2+Python+%E2%80%A2+Statistics;I+am+the+sun+%E2%98%80%EF%B8%8F+my+languages+are+the+planets;Always+coding+%C2%B7+learning+%C2%B7+shipping+%F0%9F%9A%80" alt="Animated introduction" /></a>
+
+<br/>
+
+<a href="https://github.com/kilikpola"><img src="https://img.shields.io/badge/GitHub-kilikpola-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=kilikpola&label=Profile%20views&color=7B5CFF&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/kilikpola?label=Followers&style=for-the-badge&color=00FFA3&labelColor=0d1117" alt="Followers" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🪐 My Solar System
+
+<div align="center">
+
+<img src="./assets/solar-system.svg" width="100%" alt="Solar system: I am the sun, my languages orbit as planets and my repositories as moons" />
+
+<sub>☀️ I am the sun · 🪐 my languages are the planets · 🌑 my projects are their moons · ☄️ comets are new pushes</sub>
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ☀️ whoami — The Sun
+
+```typescript
+const kilikpola: Developer = {
+  name:      "Shadow Dancer",
+  role:      "Aspiring Data Scientist",
+  orbit:     ["AI", "Machine Learning", "Computer Vision", "Linux", "Statistics"],
+  currently: "building in public",
+  planets:   ["JavaScript", "TypeScript", "HTML", "Java", "Python"],
+  moons:     ["Ghostlink", "birhan", "ghost-search", "ghostbrowser"],
+  mantra:    "Turn data into insight, and ideas into working things 🚀",
+};
+```
+
+> `$ whoami` → aspiring_data_scientist || `$ cat interests` → AI • Linux • Python • Statistics
+>
+> **Collaborations welcome when they are meaningful 🤝**
+
+### 🛰️ Mission brief
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>🎯 Role fit</h3><p>Aspiring Data Scientist · Python · ML · Computer Vision · full-stack JavaScript / TypeScript</p></td>
+<td width="33%" valign="top"><h3>🔭 Public proof</h3><p>5 repositories · 3 stars · shipped apps for web, desktop &amp; Android</p></td>
+<td width="33%" valign="top"><h3>🚀 Momentum</h3><p>205 contributions in the last year · building step by step</p></td>
+</tr>
+</table>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🌌 Moons — Featured Projects
 
 <p align="center">
-  <a href="https://www.gitskins.com">
-    <img src="https://www.gitskins.com/api/section/hero?username=kilikpola&theme=neon&style=aura" alt="kilikpola profile card" width="100%" />
-  </a>
+  <img src="https://www.gitskins.com/api/section/projects?username=kilikpola&theme=neon&repos=kilikpola%2FGhostlink%2Ckilikpola%2Fbirhan&mode=dark" width="100%" alt="Featured projects" />
 </p>
 
-<h1 align="center">🧬 Data • Intelligence • Discovery</h1>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist;Exploring+Machine+Learning+%26+AI;Learning+Computer+Vision;Turning+Data+into+Insights;Curiosity+Driven+by+Science" alt="Animated introduction" />
-</p>
+### 🌑 [Ghostlink](https://github.com/kilikpola/Ghostlink)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Exploring-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Data_Science-Learning-276DC3?style=flat-square" alt="Data Science" />
-  <img src="https://img.shields.io/badge/Machine_Learning-Exploring-F7931E?style=flat-square" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-Curious-8A2BE2?style=flat-square" alt="Artificial Intelligence" />
-</p>
+P2P encrypted communication — no servers, no metadata, no trace. Messages are blockchain-chained with SHA-256. Identity backed by BIP39 seed phrase + Shamir's Secret Sharing. Web · Desktop · Mobile.
 
-## 👋 About Me
+`JavaScript` · ⭐ 2
 
-I'm an aspiring Data Scientist interested in understanding the world through data, algorithms, and intelligent systems.
+<a href="https://github.com/kilikpola/Ghostlink"><img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&labelColor=0d1117" alt="Ghostlink code" /></a>
 
-I enjoy exploring how data reveals patterns, how machine learning models learn from information, and how technology can help solve meaningful problems. I'm building my knowledge through study, experimentation, and practical projects.
+</td>
+<td width="50%" valign="top">
 
-My curiosity also extends to the science behind technology, from mathematics and scientific computing to the ways AI can support research and healthcare.
+### 🌑 [birhan](https://github.com/kilikpola/birhan)
 
-- 📊 Exploring data analysis, data visualization, and statistical thinking.
-- 🐍 Building my programming foundation with Python.
-- 🤖 Learning machine learning and artificial intelligence concepts.
-- 👁️ Interested in computer vision and image processing with OpenCV.
-- 🔬 Curious about scientific computing and research applications.
-- 💊 Exploring the intersection of data science, healthcare, and pharmacy.
+The whole Bible offline in Amharic and English — a free Android app for Ethiopian churches. No ads, no trackers.
 
-## 🔭 Areas of Interest
+`TypeScript` · ⭐ 1
 
-| Area | What I'm interested in exploring |
-| --- | --- |
-| 📊 Data Science | Data cleaning, exploration, analysis, and visualization |
-| 🤖 Machine Learning | Learning algorithms, model evaluation, and prediction |
-| 🧠 Artificial Intelligence | Intelligent systems and practical AI applications |
-| 👁️ Computer Vision | Image processing, visual data, and OpenCV |
-| 🧬 Deep Learning | Neural networks and how models learn representations |
-| 💊 Healthcare Data Science | Data-driven questions in healthcare and pharmacy |
-| 🔬 Scientific Computing | Using programming and mathematics to explore scientific problems |
+<a href="https://github.com/kilikpola/birhan"><img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&labelColor=0d1117" alt="birhan code" /></a>
 
-## 🛠️ Tools & Technologies
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-I'm learning and experimenting with tools used across the data science ecosystem.
+### 🌑 [ghost-search](https://github.com/kilikpola/ghost-search)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode" alt="Python, Linux, Git, GitHub, and Visual Studio Code icons" />
-</p>
+`Python`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-</p>
+</td>
+<td width="50%" valign="top">
 
-## 🌱 What I'm Learning
+### 🌑 [ghostbrowser](https://github.com/kilikpola/ghostbrowser)
 
-- Strengthening my foundations in mathematics, statistics, and Python.
-- Exploring datasets and learning how to extract useful insights.
-- Practicing data cleaning, analysis, and visualization.
-- Understanding machine learning algorithms and model evaluation.
-- Experimenting with computer vision and image processing.
-- Exploring how data science can be applied to scientific and healthcare problems.
+`Java`
 
-## 📊 GitHub Analytics
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kilikpola&theme=neon&style=aura" alt="GitHub statistics" width="49%" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kilikpola&theme=neon&style=aura" alt="Most used programming languages" width="49%" />
-</p>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kilikpola&theme=neon&style=aura" alt="Contribution activity over the last year" width="100%" />
-</p>
+## ⚔️ Planets — Tech Arsenal
 
-<p align="center">
-  <i>Learning consistently, experimenting often, and building step by step.</i>
-</p>
+<div align="center">
 
-## 💡 Beyond the Code
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,java,kotlin,bash,linux,git,github,vscode&perline=12&theme=dark" alt="Tech stack" />
 
-I'm fascinated by the connections between technology and other fields of knowledge. Some questions that keep me curious:
+<br/><br/>
 
-- How can machine learning help us understand complex problems?
-- What can data reveal that we might otherwise overlook?
-- How can AI support scientific discovery and healthcare?
-- What ideas in mathematics make intelligent systems possible?
+**🧠 AI / ML &nbsp;·&nbsp; 📊 Data Science &nbsp;·&nbsp; 👁️ Computer Vision &nbsp;·&nbsp; ⚙️ Automation**
 
-## 🤝 Connect
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
 
-<p align="center">
-  <a href="https://github.com/kilikpola">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-</p>
+<br/><br/>
 
-<p align="center">
-  <b>Curiosity → Exploration → Knowledge → Innovation</b>
-</p>
+<img src="https://www.gitskins.com/api/section/stack?username=kilikpola&theme=neon&style=aura" width="100%" alt="Language stack" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 📊 Mission Telemetry
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=kilikpola&theme=neon&style=aura" width="100%" alt="GitHub stats" />
+
+<br/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=kilikpola&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🔭 Beyond the Code
+
+* 📊 **Exploring:** data analysis, visualization and statistical thinking
+* 🤖 **Learning:** machine learning, deep learning and model evaluation
+* 👁️ **Experimenting:** computer vision and image processing with OpenCV
+* 💊 **Curious about:** where data science meets healthcare and pharmacy
+* 🌠 **Open to:** interesting collaborations and useful products
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=kilikpola&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<div align="center">
+
+## 🤝 Let's Build Something Meaningful
+
+I build useful software and enjoy turning ambitious ideas into working products.
+
+<a href="https://github.com/kilikpola"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&labelColor=0d1117" alt="Start a conversation" /></a>
+
+<br/><br/>
+
+***⭐ From [Shadow Dancer](https://github.com/kilikpola) · Curiosity → Exploration → Knowledge → Innovation 🌌***
+
+<sub>Cards by <a href="https://www.gitskins.com">GitSkins</a></sub>
+
+</div>
